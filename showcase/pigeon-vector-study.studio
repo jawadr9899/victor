@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<studio version='1' name='Pigeon Vector Study' pageW='1600.00' pageH='1100.00' bg='#dceef2' zoom='0.5500' panX='0.00' panY='0.00' grid='0' tool='Pen' expanded='2,3,4' selected='20' nextId='46' nextImageId='1' leftPanelW='290.0' rightPanelW='340.0'>
+<items>
+<item id='1' kind='Rect' x='0' y='0' w='1600' h='1100' fill='#dceef2' gradientTo='#f6d6c9' gradient='1' gradKind='Linear' gradAngle='105' outline='#dceef2' opacity='100' radius='0' locked='1'><name>Sky wash</name></item>
+<item id='2' kind='Group' x='0' y='0' w='1600' h='1100' fill='#000000' parent=''><name>Atmosphere</name></item>
+<item id='3' kind='Ellipse' x='1120' y='100' w='310' h='310' fill='#ffe5a8' gradientTo='#f59b76' gradient='1' gradKind='Radial' gradAngle='0' opacity='88' shadow='1' shadowColor='#a85c68' shadowBlur='24' shadowDx='0' shadowDy='18' parent='2'><name>Warm sun</name></item>
+<item id='4' kind='Cloud' x='100' y='150' w='420' h='150' fill='#ffffff' gradientTo='#b7d9e2' gradient='1' gradKind='Linear' gradAngle='90' opacity='54' parent='2'><name>High cloud</name></item>
+<item id='5' kind='Cloud' x='620' y='80' w='360' h='120' fill='#ffffff' gradientTo='#c2dfe5' gradient='1' gradKind='Linear' gradAngle='90' opacity='38' parent='2'><name>Thin cloud</name></item>
+<item id='6' kind='Ellipse' x='1240' y='480' w='420' h='210' fill='#a8d7d2' gradientTo='#4f9ca7' gradient='1' gradKind='Linear' gradAngle='90' opacity='30' parent='2'><name>Horizon haze</name></item>
+<item id='7' kind='Group' x='210' y='220' w='1120' h='700' fill='#000000'><name>Pigeon</name></item>
+<item id='8' kind='Ellipse' x='500' y='470' w='660' h='390' fill='#394e68' gradientTo='#17263d' gradient='1' gradKind='Radial' gradAngle='0' outline='#1d2c43' lineW='8' opacity='100' shadow='1' shadowColor='#23344b' shadowBlur='24' shadowDx='16' shadowDy='24' parent='7'><name>Body</name></item>
+<item id='9' kind='Ellipse' x='380' y='285' w='430' h='420' fill='#536f8b' gradientTo='#263b56' gradient='1' gradKind='Radial' gradAngle='20' outline='#23364f' lineW='7' parent='7'><name>Head and neck</name></item>
+<item id='10' kind='Blob' x='440' y='510' w='300' h='290' fill='#4a9c9d' gradientTo='#293d63' gradient='1' gradKind='Linear' gradAngle='125' opacity='95' parent='7'><name>Iridized neck</name></item>
+<item id='11' kind='Draw' x='464' y='610' w='268' h='190' fill='#000000' outline='#79d3c2' lineW='7' closed='0' parent='7'><pts>0.02,0.58 0.15,0.25 0.32,0.08 0.52,0.16 0.72,0.02 0.98,0.27</pts><name>Neck sheen</name></item>
+<item id='12' kind='Ellipse' x='480' y='355' w='92' h='105' fill='#141d2c' outline='#0d1420' lineW='3' parent='7'><name>Eye socket</name></item>
+<item id='13' kind='Ellipse' x='502' y='377' w='48' h='55' fill='#e3a65f' outline='#101826' lineW='5' parent='7'><name>Golden iris</name></item>
+<item id='14' kind='Ellipse' x='519' y='392' w='17' h='22' fill='#101722' parent='7'><name>Pupil</name></item>
+<item id='15' kind='Ellipse' x='510' y='383' w='8' h='9' fill='#ffffff' parent='7'><name>Eye catchlight</name></item>
+<item id='16' kind='Triangle' x='305' y='430' w='190' h='130' fill='#b9a6a0' gradientTo='#705d67' gradient='1' gradKind='Linear' gradAngle='90' outline='#3c4054' lineW='5' rot='-7' parent='7'><name>Beak</name></item>
+<item id='17' kind='Ellipse' x='315' y='470' w='105' h='50' fill='#d9b3a8' outline='#665667' lineW='3' parent='7'><name>Beak cere</name></item>
+<item id='18' kind='Draw' x='590' y='550' w='530' h='300' fill='#000000' outline='#16253d' lineW='15' closed='1' gradientTo='#8ea6bd' gradient='1' gradKind='Linear' gradAngle='135' parent='7'><pts>0.03,0.55 0.10,0.18 0.27,0.02 0.48,0.13 0.70,0.04 0.91,0.20 0.98,0.53 0.85,0.80 0.57,0.98 0.28,0.88 0.08,0.72</pts><name>Folded wing</name></item>
+<item id='19' kind='Draw' x='620' y='570' w='450' h='245' fill='#263a54' outline='#a9c1cf' lineW='4' closed='1' parent='7'><pts>0.05,0.40 0.16,0.13 0.35,0.03 0.55,0.17 0.84,0.07 0.97,0.34 0.85,0.57 0.61,0.75 0.35,0.95 0.10,0.77</pts><name>Primary wing panel</name></item>
+<item id='20' kind='Draw' x='650' y='605' w='370' h='170' fill='#6e9bb0' outline='#c4e0df' lineW='3' closed='1' parent='7'><pts>0.04,0.48 0.17,0.22 0.37,0.08 0.56,0.22 0.77,0.11 0.96,0.39 0.80,0.67 0.55,0.84 0.28,0.94 0.08,0.72</pts><name>Secondary feather field</name></item>
+<item id='21' kind='Draw' x='670' y='640' w='315' h='120' fill='#9cc3c9' outline='#d8efea' lineW='2' closed='1' opacity='90' parent='7'><pts>0.03,0.50 0.18,0.18 0.40,0.04 0.65,0.17 0.94,0.46 0.73,0.73 0.45,0.96 0.14,0.78</pts><name>Blue feather tips</name></item>
+<item id='22' kind='Draw' x='1060' y='585' w='380' h='310' fill='#27384f' gradientTo='#101927' gradient='1' gradKind='Linear' gradAngle='90' outline='#17263a' lineW='8' closed='1' parent='7'><pts>0.00,0.45 0.22,0.13 0.47,0.00 0.70,0.16 0.98,0.08 0.87,0.36 1.00,0.56 0.72,0.51 0.88,0.78 0.58,0.67 0.63,1.00 0.39,0.74 0.25,0.98 0.18,0.69 0.00,0.80 0.12,0.58</pts><name>Tail fan</name></item>
+<item id='23' kind='Line' x='710' y='660' w='250' h='90' fill='#000000' outline='#d7f0ec' lineW='5' parent='7'><pts>0.00,0.60 1.00,0.35</pts><name>Wing bar</name></item>
+<item id='24' kind='Line' x='700' y='700' w='230' h='78' fill='#000000' outline='#c2dfe5' lineW='4' parent='7'><pts>0.00,0.62 1.00,0.28</pts><name>Wing bar two</name></item>
+<item id='25' kind='Line' x='720' y='735' w='210' h='62' fill='#000000' outline='#a2c4d1' lineW='3' parent='7'><pts>0.00,0.68 1.00,0.22</pts><name>Wing bar three</name></item>
+<item id='26' kind='Draw' x='690' y='780' w='180' h='110' fill='#000000' outline='#d1a56d' lineW='9' closed='0' parent='7'><pts>0.04,0.10 0.34,0.52 0.58,0.91 0.98,1.00</pts><name>Near foot</name></item>
+<item id='27' kind='Draw' x='780' y='790' w='170' h='110' fill='#000000' outline='#c58f61' lineW='8' closed='0' parent='7'><pts>0.04,0.05 0.32,0.47 0.62,0.82 0.98,0.97</pts><name>Far foot</name></item>
+<item id='28' kind='Group' x='0' y='850' w='1600' h='250' fill='#000000'><name>Perch</name></item>
+<item id='29' kind='Draw' x='130' y='930' w='1370' h='110' fill='#000000' outline='#5a3529' lineW='52' closed='0' parent='28'><pts>0.00,0.82 0.18,0.58 0.38,0.71 0.56,0.38 0.78,0.55 1.00,0.18</pts><name>Branch</name></item>
+<item id='30' kind='Draw' x='145' y='905' w='1320' h='90' fill='#000000' outline='#a86a45' lineW='12' closed='0' parent='28'><pts>0.00,0.76 0.20,0.53 0.39,0.65 0.58,0.32 0.79,0.50 1.00,0.14</pts><name>Branch highlight</name></item>
+<item id='31' kind='Draw' x='270' y='850' w='85' h='120' fill='#000000' outline='#6d402d' lineW='12' closed='0' parent='28'><pts>0.55,1.00 0.48,0.68 0.12,0.20 0.00,0.00</pts><name>Twig</name></item>
+<item id='32' kind='Ellipse' x='1180' y='925' w='48' h='30' fill='#69a45b' outline='#3c7047' lineW='2' parent='28'><name>Leaf</name></item>
+<item id='33' kind='Ellipse' x='1290' y='875' w='56' h='32' fill='#86b85e' outline='#3c7047' lineW='2' rot='-18' parent='28'><name>Leaf two</name></item>
+<item id='34' kind='Text' x='90' y='70' w='850' h='90' fill='#23344b' font='44' bold='1' letterSpacing='0.08' opacity='92'><name>Title</name><text>THE CITY PIGEON</text></item>
+<item id='35' kind='Text' x='96' y='170' w='700' h='42' fill='#536f8b' font='18' letterSpacing='0.15' opacity='85'><name>Subtitle</name><text>FORM STUDY  /  FEATHER  /  LIGHT</text></item>
+<item id='36' kind='Text' x='1160' y='1010' w='330' h='35' fill='#dceef2' font='16' align='Right' letterSpacing='0.08' opacity='85'><name>Signature</name><text>VECTOR NATURAL HISTORY</text></item>
+</items></studio>

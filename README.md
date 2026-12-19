@@ -1,3 +1,3 @@
 ### rust based graphics design tool 
-`cargo run
+`cargo build --release
 `
